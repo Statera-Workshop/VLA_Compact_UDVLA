@@ -1,0 +1,17 @@
+{
+ "name": "rob4_ud_vla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.545,
+ "chance": 0.8008,
+ "first10_loss": 3.62519,
+ "last10_loss": 1.48586,
+ "gpu_h": 0.07,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 17:03",
+ "notes": "UD-VLA (2025): future image tokens and action tokens filled in by one synchronous discrete denoising process; actions see the image, not the other way round; open loop, normalised actions; with the images of other frames 0.8924 (information); 10.0 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
